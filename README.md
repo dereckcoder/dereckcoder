@@ -45,14 +45,14 @@
 
 ### GitHub 
 <p>
-  <img src="./docs-images/github/github-foundations.png" width="180">
+  <img src="./docs-images/github/github-foundations.png" width="200">
 </p>
 
 ### Cisco 
 <p>
-  <img src="./docs-images/cisco/introduction-to-cybersecurity.png" width="140">
+  <img src="./docs-images/cisco/introduction-to-cybersecurity.png" width="130">
   &nbsp;
-  <img src="./docs-images/cisco/python-essentials-1.png" width="140">
+  <img src="./docs-images/cisco/python-essentials-1.png" width="130">
 </p>
 
 # Stack 🛠️
