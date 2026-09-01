@@ -45,7 +45,7 @@
 
 ### GitHub 
 <p>
-  <img src="./docs-images/github/github-foundations.png" width="160">
+  <img src="./docs-images/github/github-foundations.png" width="185">
 </p>
 
 ### Cisco 
